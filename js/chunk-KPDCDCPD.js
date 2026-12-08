@@ -1,1 +1,0 @@
-import{a as i,h as s}from"./chunk-U5CDSVDX.js";function c(t){let n=t.params,e=n.units,o=r=>e==="mm"?String(Math.round(r*25.4)):i(r,e);return`${o(n.length)} x ${o(n.width)} x ${o(n.height)} ${s(e)} bench`}var h=t=>t==="skin"?"top":t,m=(t,n)=>h(n)!=="top"?"Structure":t&&t.style==="carry"?"Skin":"Top";export{c as a,m as b};
