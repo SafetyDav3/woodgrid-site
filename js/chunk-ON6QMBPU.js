@@ -1,0 +1,1 @@
+import{B as r,C as n,D as i,E as d,F as p,G as s,e as a,h as o}from"./chunk-ICNKRV7K.js";n();var m=a({wait:0,baked:p(),pending:d});typeof window<"u"&&(window.quotes=m);async function k(t){return await Promise.all(o.map(e=>i("starter-"+e.id,t))),Promise.all(o.map(e=>s(e,t)||m.ask(r(e,t)).catch(()=>null)))}export{m as a,k as b};
